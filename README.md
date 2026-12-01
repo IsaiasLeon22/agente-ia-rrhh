@@ -74,7 +74,7 @@ Ejemplos:
 * Permiso administrativo → Consulta normativa y solicitud de fecha.
 * Resumen → Uso de memoria conversacional.
 
-##Instalación
+## Instalación
 
 
 ## Ejecución
